@@ -1,5 +1,5 @@
 const router = require("express").Router();
-const user = require("../controllers/userController");
+const user = require("../Controllers/userController");
 const isAuth = require("../Middleware/Auth");
 
 router.get("/books", isAuth, user.getBooks);
